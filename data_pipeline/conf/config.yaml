@@ -1,0 +1,10 @@
+# config.yaml
+paths:
+  INCOMING_DIR: data/incoming/
+  PROCESSED_DIR: data/processed/
+  CACHE_DIR: data/cache/ 
+  CHROMA_HOST: "chromadb-server" #"chromadb-server" 
+
+model_path:
+  EMBED_MODEL_NAME: "model/embeddinggemma-300m"
+  batch_size: 2
